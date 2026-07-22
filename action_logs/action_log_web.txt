@@ -1,0 +1,19 @@
+
+CENG 336 Computer Networks - Real-World Network Behavior Profiling
+EXPERIMENT 1: WEB BROWSING ACTION LOG
+
+Date: May 31, 2026
+Capture File Name: web_browsing.pcapng
+Client Local IP Address: 192.168.1.11
+
+TIMESTAMPS AND USER ACTIONS:
+
+22:44:01 - Started Wireshark packet capture on the Wi-Fi interface.
+22:44:08 - Opened Google Chrome browser (clean state).
+22:44:16 - Navigated to http://neverssl.com/ to capture plaintext HTTP traffic.
+22:44:32 - Clicked the HSTS explanation link, redirecting to the secure page: https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security (generating TLS handshake).
+22:44:45 - Navigated to https://www.technopat.net/ (HTTPS connection) and focused on the search bar.
+22:44:59 - Submitted search query "ekran kartı" (URL: https://www.technopat.net/?s=ekran+kartı) and scrolled down the search results to load dynamic elements.
+22:45:51 - Navigated to https://x.com, scrolled down the main timeline to read tweets, and watched an auto-playing video embedded in the feed without clicking the tweet itself (generating UDP/QUIC traffic).
+22:47:29 - Stopped the packet capture and saved the raw file as "web_browsing.pcapng".
+

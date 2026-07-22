@@ -1,0 +1,17 @@
+
+CENG 336 Computer Networks - Real-World Network Behavior Profiling
+EXPERIMENT 2: MESSAGING ACTION LOG
+
+Date: May 31, 2026
+Capture File Name: messaging.pcapng
+Client Local IP Address: 192.168.1.11
+
+TIMESTAMPS AND USER ACTIONS:
+
+23:14:07 - Started Wireshark packet capture on the Wi-Fi interface.
+23:14:49 - Sent a text message to peer (Gülşah) via WhatsApp Web: "Gülşah nasılsın sana ders notu atacağım".
+23:15:31 - Received a text message reply from peer: "İyiyim atabilirsin".
+23:16:03 - Uploaded and sent an image file "Ekran görüntüsü 2026-05-31 230918.png" (approx. 512 KB), generating a burst of TLS-encrypted TCP traffic.
+23:16:27 - Recorded and sent a 7-second voice note (approx. 55 KB).
+23:17:04 - Uploaded and sent a PDF document "Week11_v2.pdf" (2.3 MB), generating significant TCP packet segmentation and high bandwidth utilization.
+23:17:20 - Stopped the packet capture and saved the raw file as "messaging.pcapng".

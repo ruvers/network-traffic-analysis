@@ -1,0 +1,19 @@
+
+CENG 336 Computer Networks - Real-World Network Behavior Profiling
+EXPERIMENT 3: VIDEO STREAMING ACTION LOG
+
+Date: May 31, 2026
+Capture File Name: streaming.pcapng
+Client Local IP Address: 192.168.1.11
+
+TIMESTAMPS AND USER ACTIONS:
+
+23:50:00 - Started Wireshark packet capture on the Wi-Fi interface.
+23:50:12 - Navigated to YouTube and initiated video playback (URL: https://www.youtube.com/watch?v=RFctgFfTtsk), triggering initial buffering.
+23:50:24 - Manually changed video quality from 720p to 1080p (Full HD) to observe maximum throughput and larger QUIC payload sizes.
+23:51:12 - Paused the video. Traffic throughput dropped to near-zero as the buffer download halted.
+23:51:42 - Resumed video playback.
+23:51:54 - Lowered video resolution from 1080p to 360p to observe the decrease in packet size and bandwidth consumption.
+23:52:42 - Skipped forward 3 minutes on the video timeline, forcing a buffer reload event resulting in a sudden burst of UDP/QUIC packets.
+23:53:29 - Stopped the packet capture and saved the raw file as "streaming.pcapng".
+
